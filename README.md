@@ -77,12 +77,17 @@ Fungsionalitas / studi kasus bonus yang dipilih dari topik ini adalah
 
 ```bash
 ├── Tugas-Besar-Kelompok-H
-│   ├── Thrift.in
-│   │   ├── interface.cpp
-│   │   ├── interface.h
+│   ├── docs
+│   │   └── img
+│   │       ├── mll02-thrift.png
+│   │       └── bst-thrift.png
+│   │
+│   ├── THRIFT
 │   │   ├── main.cpp
-│   │   ├── Thrift.in.cbp
-│   │   ├── Thrift.in.layout
+│   │   ├── interface.h / interface.cpp
+│   │   ├── dummy.h / dummy.cpp
+│   │   ├── utility.h / utility.cpp
+│   │   ├── THRIFT.cbp
 │   │   │
 │   │   ├── Bonus
 │   │   │   ├── header
@@ -94,8 +99,8 @@ Fungsionalitas / studi kasus bonus yang dipilih dari topik ini adalah
 │   │   │   ├── header
 │   │   │   │   └── transaksiBST.h
 │   │   │   └── implementation
-│   │   │       ├── transaksiBST_[nim_anggota_1].cpp
-│   │   │       └── transaksiBST_[nim_anggota_2].cpp
+│   │   │       ├── transaksiBST_103012500244.cpp         # alokasi, insert, find, traversal
+│   │   │       └── transaksiBST_103012500320.cpp         # delete, min/max, tinggi, jumlah node, input
 │   │   │
 │   │   ├── Khusus
 │   │   │   ├── header
@@ -105,19 +110,20 @@ Fungsionalitas / studi kasus bonus yang dipilih dari topik ini adalah
 │   │   │
 │   │   └── MLL-02
 │   │       ├── header
+│   │       │   ├── penjual.h
 │   │       │   ├── produk.h
-│   │       │   ├── penawaran.h
-│   │       │   └── penjual.h
+│   │       │   └── penawaran.h
 │   │       └── implementation
+│   │           ├── penjual
+│   │           │   ├── penjual_103012500244.cpp          # ADT dasar, insert, find
+│   │           │   └── penjual_103012500320.cpp          # delete, print, input
 │   │           ├── produk
-│   │           │   ├── produk_[nim_anggota_1].cpp
-│   │           │   └── produk_[nim_anggota_2].cpp
-│   │           ├── penawaran
-│   │           │   ├── penawaran_[nim_anggota_1].cpp
-│   │           │   └── penawaran_[nim_anggota_2].cpp
-│   │           └── penjual
-│   │               ├── penjual_[nim_anggota_1].cpp
-│   │               └── penjual_[nim_anggota_2].cpp
-├── README.md
-└── .gitignore
+│   │           │   ├── produk_103012500244.cpp           # ADT dasar, insert, find
+│   │           │   └── produk_103012500320.cpp           # delete, print, input
+│   │           └── penawaran
+│   │               ├── penawaran_103012500244.cpp        # ADT dasar, insert, find, isReferenced
+│   │               └── penawaran_103012500320.cpp        # delete, cascade delete, print, update stok, input
+│   │
+│   ├── README.md
+│   └── .gitignore
 ```
