@@ -99,8 +99,8 @@ Fungsionalitas / studi kasus bonus yang dipilih dari topik ini adalah
 │   │   │   ├── header
 │   │   │   │   └── transaksiBST.h
 │   │   │   └── implementation
-│   │   │       ├── transaksiBST_103012500244.cpp         # alokasi, insert, find, traversal
-│   │   │       └── transaksiBST_103012500320.cpp         # delete, min/max, tinggi, jumlah node, input
+│   │   │       ├── transaksiBST_103012500244.cpp
+│   │   │       └── transaksiBST_103012500320.cpp
 │   │   │
 │   │   ├── Khusus
 │   │   │   ├── header
@@ -115,14 +115,14 @@ Fungsionalitas / studi kasus bonus yang dipilih dari topik ini adalah
 │   │       │   └── penawaran.h
 │   │       └── implementation
 │   │           ├── penjual
-│   │           │   ├── penjual_103012500244.cpp          # ADT dasar, insert, find
-│   │           │   └── penjual_103012500320.cpp          # delete, print, input
+│   │           │   ├── penjual_103012500244.cpp
+│   │           │   └── penjual_103012500320.cpp
 │   │           ├── produk
-│   │           │   ├── produk_103012500244.cpp           # ADT dasar, insert, find
-│   │           │   └── produk_103012500320.cpp           # delete, print, input
+│   │           │   ├── produk_103012500244.cpp
+│   │           │   └── produk_103012500320.cpp
 │   │           └── penawaran
-│   │               ├── penawaran_103012500244.cpp        # ADT dasar, insert, find, isReferenced
-│   │               └── penawaran_103012500320.cpp        # delete, cascade delete, print, update stok, input
+│   │               ├── penawaran_103012500244.cpp
+│   │               └── penawaran_103012500320.cpp
 │   │
 │   ├── README.md
 │   └── .gitignore
