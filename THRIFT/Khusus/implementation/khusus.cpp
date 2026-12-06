@@ -1,5 +1,6 @@
 #include "../header/khusus.h"
 
+// NIM: 103012500244
 void khusus1(ListProduk &LK, ListPenawaran &LPW, BST &T)
 /* I.S. list produk LK, list penawaran LPW, dan BST T terdefinisi
    F.S. Melakukan transaksi pembelian dengan memilih produk dan penjual.
@@ -81,6 +82,7 @@ void khusus1(ListProduk &LK, ListPenawaran &LPW, BST &T)
     }
 }
 
+// NIM: 103012500320
 void khusus2(BST &T, infotypeTransaksi x)
 /* I.S. BST T terdefinisi, x berisi data transaksi pembelian yang nomor transaksinya belum ada di T
    F.S. Menyimpan transaksi x ke BST T berdasarkan jumlah barang
@@ -91,6 +93,7 @@ void khusus2(BST &T, infotypeTransaksi x)
     insertTransaksi(T, P);
 }
 
+// NIM: 103012500320
 void khusus3(ListPenjual &LP, BST &T)
 /* I.S. list penjual LP dan BST T terdefinisi
    F.S. Menampilkan pendapatan setiap penjual dan penjual dengan pendapatan penjualan terbanyak.
@@ -132,6 +135,7 @@ void khusus3(ListPenjual &LP, BST &T)
     }
 }
 
+// NIM: 103012500244
 void khusus4(BST &T)
 /* I.S. BST T terdefinisi
    F.S. Menampilkan total transaksi aplikasi, yaitu jumlah transaksi dan total nilai seluruh transaksi.
@@ -142,6 +146,7 @@ void khusus4(BST &T)
     cout << "Total nilai transaksi : Rp " << hitungTotalNilai(T.root) << endl;
 }
 
+// NIM: 103012500320
 int hitungPendapatan(adrTransaksi P, string idPenjual)
 /* I.S. P adalah root dari (sub)pohon transaksi, idPenjual terdefinisi
    F.S. mengembalikan jumlah total harga transaksi "lunas" milik idPenjual pada (sub)pohon P
@@ -158,6 +163,7 @@ int hitungPendapatan(adrTransaksi P, string idPenjual)
     return total;
 }
 
+// NIM: 103012500244
 int hitungTotalNilai(adrTransaksi P)
 /* I.S. P adalah root dari (sub)pohon transaksi
    F.S. mengembalikan jumlah total harga seluruh transaksi pada (sub)pohon P

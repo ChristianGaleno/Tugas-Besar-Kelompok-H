@@ -118,5 +118,13 @@ infotypeTransaksi inputTransaksi();
 /* I.S. ~
    F.S. meminta data transaksi penjualan dari user */
 
+void printHeaderTransaksi();
+/* I.S. sembarang
+   F.S. judul kolom tabel transaksi ditampilkan */
+
+void printTransaksi(infotypeTransaksi x);
+/* I.S. record x terdefinisi
+   F.S. satu baris data transaksi ditampilkan */
+
 
 #endif // TRANSAKSIBST_H_INCLUDED
