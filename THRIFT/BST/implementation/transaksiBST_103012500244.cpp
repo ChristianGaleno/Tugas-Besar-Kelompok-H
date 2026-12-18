@@ -80,18 +80,27 @@ void insertTransaksi(BST &T, adrTransaksi P){
 }
 
 void printHeaderTransaksi(){
-    cout << "No Trx\tPembeli\tPenjual\tProduk\tJumlah\tTotal Harga\tStatus" << endl;
-    cout << "----------------------------------------------------------------------" << endl;
+    cout << left;
+    cout.width(10); cout << "No Trx";
+    cout.width(12); cout << "Pembeli";
+    cout.width(9);  cout << "Penjual";
+    cout.width(8);  cout << "Produk";
+    cout.width(8);  cout << "Jumlah";
+    cout.width(15); cout << "Total Harga";
+    cout << "Status" << endl;
+    cout << "-------------------------------------------------------------------------" << endl;
 }
 
 void printTransaksi(infotypeTransaksi x){
-    cout << x.noTransaksi << "\t"
-         << x.namaPembeli << "\t"
-         << x.idPenjual << "\t"
-         << x.idProduk << "\t"
-         << x.jumlahBarang << "\t"
-         << "Rp " << x.totalHarga << "\t"
-         << x.statusPembayaran << endl;
+    cout << left;
+    cout.width(10); cout << x.noTransaksi;
+    cout.width(12); cout << x.namaPembeli;
+    cout.width(9);  cout << x.idPenjual;
+    cout.width(8);  cout << x.idProduk;
+    cout.width(8);  cout << x.jumlahBarang;
+    cout << "Rp ";
+    cout.width(12); cout << x.totalHarga;
+    cout << x.statusPembayaran << endl;
 }
 
 void printInOrder(BST T){

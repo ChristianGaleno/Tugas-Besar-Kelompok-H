@@ -93,21 +93,30 @@ string tentukanStatus(int stok){
 void printHeaderPenawaran(){
 /* I.S. sembarang
    F.S. judul kolom tabel penawaran ditampilkan */
-    cout << "ID\tPenjual\t\tID\tProduk\t\t\tHarga\tKondisi\t\tStok\tStatus" << endl;
+    cout << left;
+    cout.width(6);  cout << "ID";
+    cout.width(18); cout << "Penjual";
+    cout.width(6);  cout << "ID";
+    cout.width(23); cout << "Produk";
+    cout.width(10); cout << "Harga";
+    cout.width(13); cout << "Kondisi";
+    cout.width(6);  cout << "Stok";
+    cout << "Status" << endl;
     cout << "------------------------------------------------------------------------------------------" << endl;
 }
 
 void printElmPenawaran(addressPenawaran P){
 /* I.S. P menunjuk elemen penawaran yang valid (bukan NULL)
    F.S. satu baris data penawaran beserta penjual dan produknya ditampilkan */
-    cout << P->pPenjual->info.idPenjual << "\t"
-         << P->pPenjual->info.nama << "\t"
-         << P->pProduk->info.idProduk << "\t"
-         << P->pProduk->info.namaProduk << "\t"
-         << P->info.harga << "\t"
-         << P->info.kondisiBarang << "\t"
-         << P->info.stok << "\t"
-         << P->info.status << endl;
+    cout << left;
+    cout.width(6);  cout << P->pPenjual->info.idPenjual;
+    cout.width(18); cout << P->pPenjual->info.nama;
+    cout.width(6);  cout << P->pProduk->info.idProduk;
+    cout.width(23); cout << P->pProduk->info.namaProduk;
+    cout.width(10); cout << P->info.harga;
+    cout.width(13); cout << P->info.kondisiBarang;
+    cout.width(6);  cout << P->info.stok;
+    cout << P->info.status << endl;
 }
 
 void printPenawaranByPenjual(ListPenawaran LPW, addressPenjual pPenjual){

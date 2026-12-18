@@ -15,11 +15,16 @@ void bonus1(ListProduk &LK, BST &T)
     if (isEmptyProduk(LK)) {
         cout << "List produk kosong." << endl;
     } else {
-        cout << "ID\tNama Produk\t\tTerjual" << endl;
+        cout << left;
+        cout.width(8);  cout << "ID";
+        cout.width(24); cout << "Nama Produk";
+        cout << "Terjual" << endl;
         cout << "-------------------------------------------------" << endl;
         while (P != NULL) {
             terjual = totalTerjualProduk(T.root, P->info.idProduk);
-            cout << P->info.idProduk << "\t" << P->info.namaProduk << "\t" << terjual << endl;
+            cout.width(8);  cout << P->info.idProduk;
+            cout.width(24); cout << P->info.namaProduk;
+            cout << terjual << endl;
             if (terjual > maks) {
                 maks = terjual;
             }
@@ -45,7 +50,6 @@ void bonus1(ListProduk &LK, BST &T)
         }
     }
 }
-
 // NIM: 103012500320
 void bonus2(ListProduk &LK, ListPenawaran &LPW)
 /* I.S. list produk LK dan list penawaran LPW terdefinisi

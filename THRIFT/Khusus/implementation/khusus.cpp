@@ -109,11 +109,16 @@ void khusus3(ListPenjual &LP, BST &T)
     if (isEmpty(LP)) {
         cout << "List penjual kosong." << endl;
     } else {
-        cout << "ID\tNama Penjual\tPendapatan" << endl;
+        cout << left;
+        cout.width(8);  cout << "ID";
+        cout.width(20); cout << "Nama Penjual";
+        cout << "Pendapatan" << endl;
         cout << "----------------------------------------------------------" << endl;
         while (P != NULL) {
             pendapatan = hitungPendapatan(T.root, P->info.idPenjual);
-            cout << P->info.idPenjual << "\t" << P->info.nama << "\tRp " << pendapatan << endl;
+            cout.width(8);  cout << P->info.idPenjual;
+            cout.width(20); cout << P->info.nama;
+            cout << "Rp " << pendapatan << endl;
             if (pendapatan > maks) {
                 maks = pendapatan;
                 terbanyak = P;

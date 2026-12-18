@@ -63,14 +63,18 @@ void printProduk(ListProduk LMK){
     if (isEmptyProduk(LMK)) {
         cout << "List produk kosong." << endl;
     } else {
-        cout << "ID\tNama Produk\t\tKategori\tMerek" << endl;
+        cout << left;
+        cout.width(8);  cout << "ID";
+        cout.width(24); cout << "Nama Produk";
+        cout.width(12); cout << "Kategori";
+        cout << "Merek" << endl;
         cout << "----------------------------------------------------------" << endl;
         adrProduk P = LMK.first;
         while (P != NULL) {
-            cout << P->info.idProduk << "\t"
-                 << P->info.namaProduk << "\t"
-                 << P->info.kategori << "\t"
-                 << P->info.merek << endl;
+            cout.width(8);  cout << P->info.idProduk;
+            cout.width(24); cout << P->info.namaProduk;
+            cout.width(12); cout << P->info.kategori;
+            cout << P->info.merek << endl;
             P = P->next;
         }
     }

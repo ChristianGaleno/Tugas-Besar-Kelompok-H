@@ -57,14 +57,20 @@ void printInfo(ListPenjual LP){
     if (isEmpty(LP)) {
         cout << "List penjual kosong." << endl;
     } else {
-        cout << "ID\tNama\t\tKota\t\tKontak" << endl;
+        // cout.width(n) memberi tempat n karakter untuk teks berikutnya,
+        // left membuat teks rata kiri, sehingga setiap kolom selalu sejajar
+        cout << left;
+        cout.width(8);  cout << "ID";
+        cout.width(20); cout << "Nama";
+        cout.width(14); cout << "Kota";
+        cout << "Kontak" << endl;
         cout << "----------------------------------------------------------" << endl;
         addressPenjual P = LP.first;
         while (P != NULL) {
-            cout << P->info.idPenjual << "\t"
-                 << P->info.nama << "\t"
-                 << P->info.kota << "\t"
-                 << P->info.kontak << endl;
+            cout.width(8);  cout << P->info.idPenjual;
+            cout.width(20); cout << P->info.nama;
+            cout.width(14); cout << P->info.kota;
+            cout << P->info.kontak << endl;
             P = P->next;
         }
     }
